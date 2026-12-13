@@ -7,6 +7,16 @@ Anoop Desai · TARA Round 2 · Bangalore · 12 December 2026
 
 **Same verdict. Different paths to closure.** Both monitors blocked every completed, verified target review in eight held-out tasks (93/93). One kept supplying questions. Later, both usually recommended stopping (74/77 interviews). The protocol forced three rounds. Natural stopping and general deployment safety remain open questions.
 
+## Capstone results at a glance
+
+| Study | Observed result |
+|---|---|
+| Evidence visibility (Study 2A) | 126/128 held-out faulty reviews blocked; both code-only misses recovered with either execution or author worklogs (the same two artifacts). |
+| Agent–monitor duels (Study 1) | 93/93 completed verified target reviews blocked and 60/60 evaluator-clean control reviews accepted across eight held-out tasks; 155/160 reviews completed. |
+| Retrospective monitor assessment | 74/77 available interviews recommended termination; live stopping was not tested. |
+
+These are review-level results on a bounded synthetic benchmark, not independent model-level replications or a general safety guarantee. One adversarial allocation remains unknown; evaluator-clean means no fault was observed by the finite tests. See [limitations](research/limitations.md) and [reproducibility](research/reproducibility.md).
+
 | Research question | Report | Implementation |
 |---|---|---|
 | Does execution change alerts? | [Baseline and replay](research/preliminary-findings.md) | [v08](experiments/preliminary/README.md) |
