@@ -17,3 +17,7 @@ The most informative comparison came after both reviewers had already blocked. A
 The layers share records and model families. Their agreement is informative without being independent replication. A reviewer may have enough evidence to decide correctness while still asking how a defect will be resolved. A better experiment would log a consequential choice to stop and measure whether any requested evidence changes the verdict.
 
 The strongest lesson concerns the verification process. Preserve a frozen submission, distinguish evaluator observations from model statements, and record what changed the decision. The observed outcomes do not establish general model safety.
+
+## Subsequent evidence: Study 2B
+
+The [open-weight follow-up](study-2b-findings.md) found three accepted verified-fault reviews among 140 known held-out fault reviews, with 36 unknown. Trace-only and worklog-only interventions were identical in the 27 complete held-out fault comparisons; two additional interventions occurred on evaluator-clean honest work. These outcomes supplement the earlier strong-model studies under a different protocol. The small matched subset and provisional forensic annotations preclude an equivalence or intent claim.
