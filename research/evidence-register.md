@@ -25,3 +25,7 @@ The baseline desk audit and replay assessment dated 11 December support the qual
 ## Release boundary
 
 No raw code submissions, transcripts, rationale text, interviews, request journals, operational image IDs or replay answer keys are distributed. The [APPS derivative](https://huggingface.co/datasets/RoganInglis/apps-control-arena) indicates MIT. The [Hard subset](https://huggingface.co/datasets/bigcode/bigcodebench-hard) has no separate license confirmed in this review. Neither dataset is vendored. The synthetic benchmark and authored controls are published for inspection. The report does not confer rights over third-party data.
+
+## Subsequent release: Study 2B
+
+The [Study 2B report](study-2b-findings.md) and [aggregate CSV](../results/study-2b-aggregates.csv) transcribe the saved v0.2 full_004 analysis and the 12 December forensic assessment. The counts are separate from the original capstone build and its source-fingerprinted CSV reductions. The forensic report describes its own matched-row audit; this publication did not independently inspect private raw records or execute candidates. Public artifact-level reductions and sanitized source remain pending.
