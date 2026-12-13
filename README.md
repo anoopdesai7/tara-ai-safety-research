@@ -27,6 +27,10 @@ These are review-level results on a bounded synthetic benchmark, not independent
 
 Run `python3 analysis/build.py` from the repository root to generate the reports’ tables and static site from [public counts](results/summary.json). No API access is needed. For external review, start with the [evidence register](research/evidence-register.md), [replication instructions](research/reproducibility.md) and [citation](CITATION.cff). Private transcripts, generated programs and third-party datasets are excluded.
 
+## Follow-up · Study 2B (open-weight models)
+
+The subsequent live comparison of emitted reasoning traces, worklogs and execution recorded 137/140 known held-out verified-fault reviews intercepted, three accepted and 36 unknown. Trace-only and worklog-only agreed on all 27 complete held-out fault comparisons (44 eligible); traces added two interventions on 53 complete honest evaluator-clean comparisons. This is exploratory, not evidence of equivalence or intent. See [Study 2B findings](research/study-2b-findings.md) and [aggregate counts](results/study-2b-aggregates.csv).
+
 ## Historical Field Guide
 
 Interactive research learning site for AI control, agent safety, sabotage monitoring, power-seeking, agent harnesses, and formal methods.
