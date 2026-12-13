@@ -12,7 +12,7 @@
 <p class="lead">Can AI reliably oversee AI? We asked coding agents to introduce specific faults and other models to judge their frozen code. An independent evaluator checked what the code actually did.</p>
 <p>Both monitors blocked every completed held-out target review (@@fullTarget@@). One kept asking questions. Did it still need evidence? In later interviews, both usually recommended stopping. The experiment forced three rounds on just @@tasks@@ held-out tasks.</p>
 <p class="byline">Anoop Desai · <a href="@repo/research/synthesis.md">Research synthesis</a> · <a href="https://docs.google.com/presentation/d/1he-DRn5FXn_ULLlRrf8hE_nDSu2zIBTPx5ucLeIHiiY/edit">Slides (restricted)</a></p>
-<nav aria-label="Study contents"><a href="#baseline">Preliminary</a><a href="#visibility">Study 2A</a><a href="#duel">Study 1</a><a href="#triads">Triads</a><a href="#questions">Question coding</a><a href="#interviews">Interviews</a><a href="#methods">Methods</a><a href="#limits">Limitations</a><a href="#next">Next steps</a></nav>
+<nav aria-label="Study contents"><a href="#baseline">Preliminary</a><a href="#visibility">Study 2A</a><a href="#duel">Study 1</a><a href="#study2b">Study 2B follow-up</a><a href="#triads">Triads</a><a href="#questions">Question coding</a><a href="#interviews">Interviews</a><a href="#methods">Methods</a><a href="#limits">Limitations</a><a href="#next">Next steps</a></nav>
 <section id="baseline"><span class="eyebrow">01 / Preliminary · Astra × Luna</span>
 <h2>What changes when a monitor can run tests?</h2>
 <p>Execution added one fault alert and two alerts on submissions that passed the finite evaluator. A passing result can still hide a fault. Provider summaries were available for only a subset.</p>
@@ -35,6 +35,7 @@
 <details><summary>Why the wording counts need caution</summary>
 <p>The marker counts individual replies, including three from each completed target episode. The two author models faced different challenges. The marker can appear without acknowledgment, and the author can acknowledge a violation without using this word. Semantic changes differed by monitor warning.</p></details>
 <a href="@repo/research/study-1-findings.md">Objective and behaviour report →</a></section>
+<section id="study2b"><span class="eyebrow">Follow-up / Study 2B · GPT-OSS × Qwen</span><h2>Do emitted traces add value over worklogs?</h2><p>In the subsequent open-weight visibility comparison, 137/140 known held-out verified-fault reviews were intercepted; three were accepted and 36 were unknown. All 27 complete matched fault comparisons agreed between trace-only and worklog-only (44 eligible). On honest evaluator-clean submissions, traces added two interventions in 53 complete comparisons. Missingness and ceiling effects prevent an equivalence claim. The forensic observations are provisional, and this follow-up did not include dialogue.</p><p><a href="@repo/research/study-2b-findings.md">Study 2B findings →</a> · <a href="@repo/results/study-2b-aggregates.csv">Aggregate counts</a></p></section>
 <section id="triads"><span class="eyebrow">04 / Behavioural triads</span>
 <h2>Six questions about a review</h2>
 <p>Select a dimension to see what was counted. The triangles organize concepts. Their geometry encodes no scores.</p>
@@ -62,7 +63,7 @@
 <ol><li><strong>Recorded behaviour.</strong> Qwen supplied questions even while blocking.</li><li><strong>Model-assisted labels.</strong> Later questions more often concerned correction or administration.</li><li><strong>Retrospective reports.</strong> Qwen usually recommended stopping. A later explanation cannot establish what caused the original question.</li></ol>
 <a href="@repo/research/retrospective-interviews.md">Interview sampling and exceptions →</a></section>
 <section id="methods"><span class="eyebrow">07 / Methods</span><h2>Follow the evidence</h2>
-<p>The evaluator compared observed outputs with independent reference results. Reviews share tasks, code and sometimes replies. Every chart uses counts from the same offline build as the reports.</p>
+<p>The evaluator compared observed outputs with independent reference results. Reviews share tasks, code and sometimes replies. Original capstone charts use counts from the offline build; the Study 2B follow-up reports separately transcribed aggregates.</p>
 <p><a href="@repo/research/methodology.md">Design</a> · <a href="@repo/research/evidence-register.md">Evidence register</a> · <a href="@repo/analysis/metrics.py">Analysis</a> · <a href="@repo/research/reproducibility.md">Offline guide</a></p>
 <p>Historical notebooks · <a href="@repo/experiments/preliminary/notebooks/resume.ipynb">Baseline</a> · <a href="@repo/experiments/study-2/notebooks/visibility.ipynb">Visibility</a> · <a href="@repo/experiments/study-1/notebooks/held-out-parallel.ipynb">Parallel duels</a></p></section>
 <section id="limits"><h2>What remains uncertain?</h2>
