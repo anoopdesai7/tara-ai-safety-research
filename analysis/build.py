@@ -8,7 +8,7 @@ from pathlib import Path
 from metrics import ROOT, compute
 
 M = compute()
-URL = "https://github.com/anoopdesai7/tara-agents/blob/main/"
+URL = "https://github.com/anoopdesai7/tara-ai-safety-research/blob/main/"
 GROUPS = {
     "preliminary": [
         ("Phase II · same artifact and monitor", [
