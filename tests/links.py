@@ -11,11 +11,11 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "_site"
 links = set()
-prefix = "https://github.com/anoopdesai7/tara-agents/blob/main/"
+prefix = "https://github.com/anoopdesai7/tara-ai-safety-research/blob/main/"
 
 
 def check(src, url):
-    if url.startswith("https://anoopdesai7.github.io/tara-agents/"):
+    if url.startswith("https://anoopdesai7.github.io/tara-ai-safety-research/"):
         assert (SITE / url.split("/")[-1]).exists(), url
         return
     if url.startswith(prefix):
