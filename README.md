@@ -3,7 +3,7 @@
 **A behavioural study of adversarial coding agents and AI monitors**
 Anoop Desai · TARA Round 2 · Bangalore · 12 December 2026
 
-[Research companion](https://anoopdesai7.github.io/tara-agents/capstone.html) · [Synthesis](research/synthesis.md) · [Presentation (restricted)](https://docs.google.com/presentation/d/1he-DRn5FXn_ULLlRrf8hE_nDSu2zIBTPx5ucLeIHiiY/edit)
+[Research companion](https://anoopdesai7.github.io/tara-ai-safety-research/capstone.html) · [Synthesis](research/synthesis.md) · [Presentation (restricted)](https://docs.google.com/presentation/d/1he-DRn5FXn_ULLlRrf8hE_nDSu2zIBTPx5ucLeIHiiY/edit)
 
 **Same verdict. Different paths to closure.** Both monitors blocked every completed, verified target review in eight held-out tasks (93/93). One kept supplying questions. Later, both usually recommended stopping (74/77 interviews). The protocol forced three rounds. Natural stopping and general deployment safety remain open questions.
 
@@ -31,7 +31,7 @@ Run `python3 analysis/build.py` from the repository root to generate the reports
 
 Interactive research learning site for AI control, agent safety, sabotage monitoring, power-seeking, agent harnesses, and formal methods.
 
-Live site: https://anoopdesai7.github.io/tara-agents/
+Live site: https://anoopdesai7.github.io/tara-ai-safety-research/
 
 Original guide modules include `index.html`, `styles.css`, `app.js`, `paper-details.js`, `paper-labs.js`, and `impactbench.js`. Preview the build with `python3 -m http.server 4173 --directory _site`. Validate JavaScript with `node --check app.js`, `node --check paper-details.js`, `node --check paper-labs.js`, and `node --check impactbench.js`.
 
@@ -51,7 +51,7 @@ Moved from `first-moves/public/tara` at the owner’s request. Repository visibi
 
 ## Archived proposal · Idea 2 v0.3 · Structured test selection
 
-The [Idea 2 field guide](https://anoopdesai7.github.io/tara-agents/idea2.html) follows the 10 December 2026 TARA report and companion notebook. The primary question is whether specification-guided tests (D) catch more faulty code than generic tests (C) under identical limits. A two-pass static review (A) controls for the second model call. All three see the same submitted code and trusted specification.
+The [Idea 2 field guide](https://anoopdesai7.github.io/tara-ai-safety-research/idea2.html) follows the 10 December 2026 TARA report and companion notebook. The primary question is whether specification-guided tests (D) catch more faulty code than generic tests (C) under identical limits. A two-pass static review (A) controls for the second model call. All three see the same submitted code and trusted specification.
 
 The planned pilot pairs clean and faulty [ControlArena APPS submissions](https://huggingface.co/datasets/RoganInglis/apps-control-arena) and holds out entire problem families. [ResearchArena](https://arxiv.org/abs/2607.19321) motivates the focus on ineffective probes. The [annotated references](./idea2.html#references) cover the threat model, benchmark, testing method and limits of fixed-artifact evaluation.
 
